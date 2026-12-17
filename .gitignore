@@ -1,0 +1,6 @@
+.DS_Store
+.workbuddy-ai/
+MuseMulti/.build/
+MuseMulti/MuseMulti.app/
+MuseMulti/dist/
+*.dmg
