@@ -2,6 +2,8 @@
 
 一个 macOS 上的 **Muse 多开器**：为每个分身生成独立的安装副本、独立的数据目录与独立的钥匙串命名空间，与原版 `/Applications/Muse.app` 互不影响。原版只读使用，**不修改原版任何文件**。
 
+> GitHub 仓库：<https://github.com/jtnetcc/MuseMulti> · 下载：[Releases](https://github.com/jtnetcc/MuseMulti/releases)
+
 ![界面截图](docs/screenshot.png)
 
 ## 特性
@@ -25,7 +27,7 @@
 
 ## 下载安装
 
-- **方式 A**：到 [Releases](../../releases) 下载 `MuseMulti-1.0.0.dmg`，双击挂载后把 `MuseMulti.app` 拖入 `Applications`。
+- **方式 A**：到 [Releases](https://github.com/jtnetcc/MuseMulti/releases) 下载 `MuseMulti-1.0.0.dmg`，双击挂载后把 `MuseMulti.app` 拖入 `Applications`。
 - **方式 B**：从源码构建（见下文），产物为 `MuseMulti/MuseMulti.app`。
 
 首次打开若被 Gatekeeper 拦截（本项目使用 ad-hoc 签名），在 Finder 中右键 `MuseMulti.app` →「打开」一次即可。
